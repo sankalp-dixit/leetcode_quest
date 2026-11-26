@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sankalp-dixit/questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sankalp-dixit/questions/tree/master/0016-3sum-closest) |
 | [0141-linked-list-cycle](https://github.com/sankalp-dixit/questions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/sankalp-dixit/questions/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sankalp-dixit/questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/sankalp-dixit/questions/tree/master/0287-find-the-duplicate-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sankalp-dixit/questions/tree/master/0977-squares-of-a-sorted-array) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/sankalp-dixit/questions/tree/master/0143-reorder-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sankalp-dixit/questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sankalp-dixit/questions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/sankalp-dixit/questions/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -178,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/sankalp-dixit/questions/tree/master/0287-find-the-duplicate-number) |
+## Recursion
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/sankalp-dixit/questions/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
